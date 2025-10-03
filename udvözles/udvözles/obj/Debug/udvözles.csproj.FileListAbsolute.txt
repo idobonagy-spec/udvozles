@@ -1,0 +1,7 @@
+C:\Users\tanulo\source\repos\udvözles\udvözles\bin\Debug\udvözles.exe.config
+C:\Users\tanulo\source\repos\udvözles\udvözles\bin\Debug\udvözles.exe
+C:\Users\tanulo\source\repos\udvözles\udvözles\bin\Debug\udvözles.pdb
+C:\Users\tanulo\source\repos\udvözles\udvözles\obj\Debug\udvözles.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\udvözles\udvözles\obj\Debug\udvözles.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\udvözles\udvözles\obj\Debug\udvözles.exe
+C:\Users\tanulo\source\repos\udvözles\udvözles\obj\Debug\udvözles.pdb
